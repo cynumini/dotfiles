@@ -35,7 +35,7 @@ icon-extract() {
 }
 
 compress() {
-    tar -cf - $1 | zstd -19 -o $2.tar.zst
+    7z a -mx9 $2 $1
 }
 
 mount-iso() {

@@ -4,7 +4,6 @@ My personal dotfiles, including configuration files and scripts.
 - XDG user directories (~user-dirs.dirs~)
 - autostart (~mpd-mpris.desktop~, ~mpd.desktop~)
 - bash (~.bashrc~, ~.bash_profile~)
-- btop (~btop.conf~)
 - clang (~.clang-format~)
 - emacs (~.emacs~)
 - fcitx5 (~config~)
@@ -28,6 +27,8 @@ My personal dotfiles, including configuration files and scripts.
   ~tts-jp.py~
 - ~recover-kde.sh~ - recover KDE after visual glitches
 - ~bookmarks.py~
+- ~anime-to-phone.bash~ - convert any video to HEVC and move it to a
+  directory that syncs with the phone.
 * Deployment
 #+BEGIN_SRC sh
 ./deploy.bash
