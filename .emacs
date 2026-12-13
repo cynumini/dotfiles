@@ -71,7 +71,7 @@
 (keymap-global-set "C-c g"
                    (lambda ()
                      (interactive)
-                     (dired "~/documents/org")))
+                     (dired "~/documents/docs/")))
 
 (keymap-global-set "C-c c" 'comment-or-uncomment-region)
 
@@ -172,11 +172,13 @@
  '(ido-everywhere t)
  '(ido-mode 'both nil (ido))
  '(indent-tabs-mode nil)
+ '(ispell-dictionary "en_US")
+ '(ispell-local-dictionary "en_US")
  '(lua-indent-level 4)
  '(lua-indent-nested-block-content-align t)
  '(menu-bar-mode nil)
  '(meson-indent-basic 4)
- '(org-agenda-files '("~/documents/org/routine.org"))
+ '(org-agenda-files '("~/documents/docs/routine.org"))
  '(org-log-repeat nil)
  '(org-priority-default 69)
  '(org-priority-lowest 69)

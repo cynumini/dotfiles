@@ -1,4 +1,25 @@
 * Changelog
+** [0.21] - 2026-12-13
+*** autostart
+- remove ~autostart~
+*** mpv
+- use hardware decoding by default
+*** nvim
+- move ~c.lua~ to the correct directory
+- create ~markdown.lua~ to align tabs and spaces with the markdown
+  formatter
+- add a ~gdscript~ LSP server config.
+- add ~conform.nvim~
+*** emacs
+- rename the ~org~ directory to ~docs~
+- fix ~ispell~
+*** scripts
+- improve ~anime-to-phone.bash~
+- fix the bookmarks path in ~bookmarks.py~
+- add ~music-to-opus.bash~
+- adapt ~screenshot.sh~ to work with ~spectacle~
+- add ~update-session-env.sh~
+- disable wallpaper setting in ~wallpaper.bash~
 ** [0.20] - 2026-12-03
 *** bashrc
 - use ~7z~ for ~compress~

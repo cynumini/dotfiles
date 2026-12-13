@@ -1,5 +1,5 @@
 -- KANAGAWA
-vim.pack.add({{src = "https://github.com/rebelot/kanagawa.nvim"}})
+vim.pack.add({ { src = "https://github.com/rebelot/kanagawa.nvim" } })
 
 -- theme
 vim.cmd.colorscheme("kanagawa")
@@ -16,11 +16,10 @@ vim.pack.add { { src = 'https://github.com/neovim/nvim-lspconfig' } }
 vim.lsp.enable('serve_d')
 vim.lsp.enable('basedpyright')
 vim.lsp.enable('clangd')
+vim.lsp.enable('gdscript')
 vim.lsp.enable('ruff')
 require("lua_ls") -- curstom lua_ls config
 vim.lsp.enable('lua_ls')
-
-vim.keymap.set("n", "<leader>f", vim.lsp.buf.format)
 
 -- blink
 vim.pack.add({ 'https://github.com/saghen/blink.lib', 'https://github.com/saghen/blink.cmp' })
@@ -41,15 +40,13 @@ vim.keymap.set("n", "<leader>d", FzfLua.diagnostics_document)
 
 
 -- nvim-treesitter
-vim.pack.add({
-    { src = 'https://github.com/nvim-treesitter/nvim-treesitter' },
-})
+vim.pack.add({ { src = 'https://github.com/nvim-treesitter/nvim-treesitter' } })
 require('nvim-treesitter').setup()
 require('nvim-treesitter').install { 'lua', 'c', 'zig', 'python' }
 
 vim.api.nvim_create_autocmd('FileType', {
-  pattern = { '<filetype>' },
-  callback = function() vim.treesitter.start() end,
+    pattern = { '<filetype>' },
+    callback = function() vim.treesitter.start() end,
 })
 
 vim.filetype.add({
@@ -59,6 +56,13 @@ vim.filetype.add({
     },
 })
 
+-- conform.nvim
+vim.pack.add({ { src = "https://github.com/stevearc/conform.nvim" } })
+local conform = require("conform")
+conform.setup({ formatters_by_ft = { markdown = { "prettier" }, gdscript = { "gdscript-formatter" } } })
+vim.keymap.set("n", "<leader>f", function()
+    conform.format({ lsp_format = "fallback" })
+end, { desc = "Format buffer" })
+
 -- vim.wo[0][0].foldexpr = 'v:lua.vim.treesitter.foldexpr()'
 -- vim.wo[0][0].foldmethod = 'expr'
-

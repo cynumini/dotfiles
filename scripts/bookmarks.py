@@ -6,7 +6,7 @@ import webbrowser
 from pathlib import Path
 from typing import cast
 
-BOOKMARKS_FILE = Path.home() / "documents/org/bookmarks.csv"
+BOOKMARKS_FILE = Path.home() / "documents/docs/bookmarks.csv"
 
 
 def main() -> int:

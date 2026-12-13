@@ -2,7 +2,6 @@
 My personal dotfiles, including configuration files and scripts.
 * Configurations
 - XDG user directories (~user-dirs.dirs~)
-- autostart (~mpd-mpris.desktop~, ~mpd.desktop~)
 - bash (~.bashrc~, ~.bash_profile~)
 - clang (~.clang-format~)
 - emacs (~.emacs~)
@@ -26,9 +25,14 @@ My personal dotfiles, including configuration files and scripts.
 - ~new-tts.py~ - WIP script that will combine my old ~tts.py~ and
   ~tts-jp.py~
 - ~recover-kde.sh~ - recover KDE after visual glitches
-- ~bookmarks.py~
+- ~bookmarks.py~ - script for using rofi as bookmark manager
 - ~anime-to-phone.bash~ - convert any video to HEVC and move it to a
-  directory that syncs with the phone.
+  directory that syncs with the phone
+- ~update-session-env.sh~ - experimental script that allows use D-Bus
+  inside cron
+- ~music-to-opus.bash~ - convert all music in subdirectories to Opus
+- ~screenshot.sh~ - script that takes screenshot and puts it in the
+  correct directory
 * Deployment
 #+BEGIN_SRC sh
 ./deploy.bash
