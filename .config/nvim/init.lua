@@ -17,6 +17,7 @@ vim.lsp.enable('serve_d')
 vim.lsp.enable('basedpyright')
 vim.lsp.enable('clangd')
 vim.lsp.enable('gdscript')
+vim.lsp.enable('zls')
 vim.lsp.enable('ruff')
 require("lua_ls") -- curstom lua_ls config
 vim.lsp.enable('lua_ls')

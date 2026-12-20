@@ -1,4 +1,11 @@
 * Changelog
+** [0.22] - 2026-12-20
+*** bash
+- add ~zig~ to ~PATH~
+- fix the ~compress~ command
+*** nvim
+- add ~zls~
+- set up ~treesitter~ for ~zig~
 ** [0.21] - 2026-12-13
 *** autostart
 - remove ~autostart~

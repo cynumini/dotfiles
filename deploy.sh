@@ -12,7 +12,6 @@ symlink() {
 symlink ".bash_profile"
 symlink ".bashrc"
 symlink ".clang-format"
-symlink ".config/autostart"
 symlink ".config/fcitx5/config"
 symlink ".config/fontconfig/conf.d/99-japanese-fonts.conf"
 symlink ".config/foot"

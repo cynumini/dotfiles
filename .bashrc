@@ -35,7 +35,7 @@ icon-extract() {
 }
 
 compress() {
-    7z a -mx9 $2 $1
+    7z a -mx9 "$2" "$1"
 }
 
 mount-iso() {
