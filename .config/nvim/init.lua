@@ -21,6 +21,7 @@ vim.lsp.enable('zls')
 vim.lsp.enable('ruff')
 require("lua_ls") -- curstom lua_ls config
 vim.lsp.enable('lua_ls')
+vim.lsp.enable('nim_langserver')
 
 -- blink
 vim.pack.add({ 'https://github.com/saghen/blink.lib', 'https://github.com/saghen/blink.cmp' })
@@ -43,7 +44,7 @@ vim.keymap.set("n", "<leader>d", FzfLua.diagnostics_document)
 -- nvim-treesitter
 vim.pack.add({ { src = 'https://github.com/nvim-treesitter/nvim-treesitter' } })
 require('nvim-treesitter').setup()
-require('nvim-treesitter').install { 'lua', 'c', 'zig', 'python' }
+require('nvim-treesitter').install { 'lua', 'c', 'zig', 'python', 'nim' }
 
 vim.api.nvim_create_autocmd('FileType', {
     pattern = { '<filetype>' },
